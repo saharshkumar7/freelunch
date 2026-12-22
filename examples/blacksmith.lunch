@@ -1,0 +1,9 @@
+# A game economy. The scrap recycler and the vendor never met in testing.
+shop Ye Olde Blacksmith
+money gold
+
+Buy ore: 12 gold -> 1 ore
+Smelt: 2 ore -> 1 ingot
+Forge a dagger: 1 ingot + 3 gold -> 1 dagger + 1 scrap
+Sell a dagger: 1 dagger -> 25 gold
+Recycle scrap: 8 scrap -> 3 ingot

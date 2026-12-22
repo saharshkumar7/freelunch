@@ -1,0 +1,11 @@
+# Until July 2011 the US Mint sold $1 coins at face value, by credit card.
+# People deposited the coins, paid off the card and kept the miles.
+# Amounts here are illustrative. One mile is valued at one cent.
+shop US Mint dollar coins
+money cash $
+start 250 card-limit
+
+Order coins by card: 250 card-limit -> 250 coins + 250 miles
+Deposit the coins: 250 coins -> $250
+Pay off the card: $250 -> 250 card-limit
+Book a flight: 25,000 miles -> $250

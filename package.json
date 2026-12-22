@@ -1,0 +1,65 @@
+{
+  "name": "freelunch",
+  "version": "0.1.0",
+  "description": "Prove nobody can loop your coupons, refunds, referrals and points for free money.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Saharsh Kumar (https://github.com/saharshkumar7)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saharshkumar7/freelunch.git"
+  },
+  "homepage": "https://saharshkumar7.github.io/freelunch/",
+  "keywords": [
+    "business-logic",
+    "promo-abuse",
+    "loyalty",
+    "coupons",
+    "refunds",
+    "game-economy",
+    "formal-verification",
+    "linear-programming",
+    "exploit",
+    "ci"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "bin": {
+    "freelunch": "dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "dev": "vite site",
+    "site:build": "vite build site",
+    "site:preview": "vite preview site"
+  },
+  "devDependencies": {
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.187.0",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

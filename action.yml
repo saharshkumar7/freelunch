@@ -1,0 +1,23 @@
+name: Freelunch
+description: Fail the build when coupon, refund, referral or points rules can be looped for free money.
+author: Saharsh Kumar
+branding:
+  icon: dollar-sign
+  color: red
+
+inputs:
+  path:
+    description: A .lunch file, or a folder to search for them.
+    default: .
+
+runs:
+  using: composite
+  steps:
+    # Node 24 runs the TypeScript source directly, so nothing needs installing or building.
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24
+    - shell: bash
+      run: node "$GITHUB_ACTION_PATH/src/cli.ts" check "$RULES" --github
+      env:
+        RULES: ${{ inputs.path }}

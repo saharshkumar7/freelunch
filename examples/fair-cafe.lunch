@@ -1,0 +1,9 @@
+# The coffee shop with the hole closed, plus a welcome voucher. Provably safe.
+shop Fair Cafe
+money cash ₹
+start 1 voucher
+
+Buy a coffee: ₹100 -> 1 coffee + 10 points
+Refund a coffee: 1 coffee + 10 points -> ₹100
+Redeem points: 100 points -> ₹10
+Use the voucher: 1 voucher -> ₹50

@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "noEmit": true, "rootDir": ".", "lib": ["ES2023", "DOM", "DOM.Iterable"], "types": ["node", "vite/client"], "module": "ESNext", "moduleResolution": "Bundler", "allowImportingTsExtensions": true, "rewriteRelativeImportExtensions": false },
+  "include": ["src", "test", "site/src"]
+}

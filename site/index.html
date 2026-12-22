@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Freelunch: prove nobody can loop your rules for free money</title>
+    <meta name="claude:search" content="Landing page and live playground for Freelunch, an open-source checker that finds free-money loops in coupon, refund, referral, loyalty-point and game-economy rules. Type rules into the editor to see the exploit loop animate, apply one-line fixes and get a price-tag proof of safety. Bold tomato, mustard and pickle-green design with a 3D receipt infinity loop, scroll-driven receipt printer and animated stamps." />
+    <meta name="description" content="Coupons, refunds, referrals, points and crafting. Freelunch finds the loop that prints free money, shows the exact steps, writes the one-line fix and proves it is closed. Open source, exact arithmetic, runs in your browser." />
+    <meta name="theme-color" content="#ec3b24" />
+    <meta property="og:title" content="Freelunch: someone will find the free lunch in your rules" />
+    <meta property="og:description" content="Find, replay, fix and prove. An open-source checker for money loops in coupons, refunds, referrals, points and game economies." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ec3b24'/%3E%3Cpath d='M14 32c0-7 5-11 10-11 9 0 13 22 22 22 5 0 8-4 8-11s-3-11-8-11c-9 0-13 22-22 22-5 0-10-4-10-11z' fill='none' stroke='%23fff8ea' stroke-width='6'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"><span></span></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav" data-nav>
+      <a class="logo" href="#top" aria-label="Freelunch home"><svg viewBox="0 0 64 32" aria-hidden="true"><path d="M4 16c0-7 5-11 10-11 9 0 13 22 22 22 5 0 8-4 8-11S41 5 36 5C27 5 23 27 14 27 9 27 4 23 4 16z" /></svg>free<b>lunch</b></a>
+      <nav class="nav-links">
+        <a href="#story">The leak</a>
+        <a href="#kitchen">Try it</a>
+        <a href="#proof">The proof</a>
+        <a href="#ship">Ship it</a>
+      </nav>
+      <a class="nav-cta magnetic" href="https://github.com/saharshkumar7/freelunch">GitHub</a>
+    </header>
+
+    <main>
+      <section id="top" class="hero">
+        <canvas class="hero-gl" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <p class="eyebrow" data-intro><span class="pulse"></span>Open source · exact arithmetic · zero guesswork</p>
+          <h1 class="hero-title">
+            <span class="line">Someone will find</span>
+            <span class="line">the <em class="sticker">free lunch</em></span>
+            <span class="line">in your rules.</span>
+          </h1>
+          <p class="hero-sub" data-intro>Coupons, refunds, referrals, points, crafting. Freelunch finds the loop that prints money, shows the exact steps, writes the one-line fix, and <strong>proves</strong> it's closed.</p>
+          <div class="hero-actions" data-intro>
+            <a class="btn btn-ink magnetic" href="#kitchen">Find a free lunch <span aria-hidden="true">↓</span></a>
+            <button class="cmd magnetic" data-copy="npx github:saharshkumar7/freelunch check"><span class="cmd-prompt">$</span> npx github:saharshkumar7/freelunch check<span class="cmd-hint">copy</span></button>
+          </div>
+        </div>
+        <div class="hero-meter" data-intro>
+          <span>Leaked by the loop behind this text since you arrived</span>
+          <strong data-leak>₹0</strong>
+        </div>
+        <a class="scroll-cue" href="#story" aria-label="Scroll down"><span></span></a>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" data-marquee>
+          <span>Buy a coffee</span><i>→</i><span>Refund it</span><i>→</i><span>Keep the points</span><i>→</i><span>Repeat forever</span><i>✺</i>
+          <span>Buy a coffee</span><i>→</i><span>Refund it</span><i>→</i><span>Keep the points</span><i>→</i><span>Repeat forever</span><i>✺</i>
+        </div>
+      </div>
+
+      <section id="story" class="story">
+        <div class="story-pin">
+          <div class="story-left">
+            <p class="kicker">Exhibit A · Corner Coffee</p>
+            <h2 class="story-title">Three rules.<br />Each one is fine.</h2>
+            <ol class="menu-board">
+              <li class="menu-card" data-rule-card><span class="menu-no">01</span><span class="menu-name">Buy a coffee</span><code>₹100 → 1 coffee + 10 points</code></li>
+              <li class="menu-card" data-rule-card><span class="menu-no">02</span><span class="menu-name">Refund a coffee</span><code>1 coffee → ₹100</code></li>
+              <li class="menu-card" data-rule-card><span class="menu-no">03</span><span class="menu-name">Redeem points</span><code>100 points → ₹10</code></li>
+            </ol>
+            <p class="story-punch">Together, they print <mark>₹10 a lap. Forever.</mark> Freelunch found it in <b data-ms>3</b> ms, starting with <b data-capital>₹100</b>.</p>
+          </div>
+          <div class="story-right">
+            <div class="printer">
+              <div class="printer-slot"></div>
+              <div class="receipt-window">
+                <div class="receipt" data-paper>
+                  <p class="receipt-head">CORNER COFFEE<br /><small>customer copy · table 4</small></p>
+                  <ol class="receipt-lines" data-lines></ol>
+                </div>
+              </div>
+              <div class="till">
+                <div><span>Cash in hand</span><b data-cash>₹100</b></div>
+                <div><span>Points</span><b data-points>0</b></div>
+              </div>
+              <div class="stamp" aria-hidden="true">FREE<br />LUNCH<small>+₹10 / LAP</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kitchen" class="kitchen">
+        <div class="section-head">
+          <p class="kicker">The kitchen</p>
+          <h2 class="section-title" data-split>Bring your own rules.</h2>
+          <p class="section-sub" data-reveal>Pick a menu or type your own. It re-checks on every keystroke, right here in your browser. Your rules never leave the page.</p>
+        </div>
+        <div class="chips" data-examples></div>
+        <div class="kitchen-grid">
+          <div class="editor" data-reveal>
+            <div class="editor-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="editor-file" data-file>corner-coffee.lunch</span>
+              <span class="editor-time" data-time></span>
+            </div>
+            <div class="editor-body">
+              <pre class="editor-gutter" aria-hidden="true" data-gutter></pre>
+              <div class="editor-stack">
+                <pre class="editor-hl" aria-hidden="true" data-hl></pre>
+                <textarea class="editor-input" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" data-input aria-label="Your rules, one per line"></textarea>
+              </div>
+            </div>
+            <div class="editor-foot">
+              <p>One rule per line: <code>Name: what it takes -&gt; what it gives</code>. Notes in brackets: <code>[once]</code> <code>[limit 3 per account]</code> <code>[opens account]</code> <code>[needs 500 points]</code></p>
+              <button class="ghost" data-share>Share these rules</button>
+            </div>
+          </div>
+          <div class="verdict" data-verdict aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="proof" class="proof">
+        <div class="section-head">
+          <p class="kicker">How it knows</p>
+          <h2 class="section-title" data-split>Not a hunch. A proof.</h2>
+        </div>
+        <div class="proof-cards">
+          <article class="proof-card">
+            <span class="proof-n">01</span>
+            <h3>Find</h3>
+            <p>Every rule becomes a move that changes what a customer holds. Linear programming over exact fractions finds the cheapest combination of moves that leaves them richer and never shorter on anything.</p>
+            <div class="proof-art art-find" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="proof-card">
+            <span class="proof-n">02</span>
+            <h3>Replay</h3>
+            <p>A separate, plain simulator plays the loop twice, move by move, with only the money it says you need. If a single step fails, nothing is reported.</p>
+            <div class="proof-art art-replay" aria-hidden="true"><span>₹100</span><span>₹110</span><span>₹120</span></div>
+          </article>
+          <article class="proof-card">
+            <span class="proof-n">03</span>
+            <h3>Prove</h3>
+            <p>No loop? You get a price for everything such that no rule ever gives more than it takes. That is a certificate: check it with a calculator, or with the 20-line checker that ships with it.</p>
+            <div class="proof-art art-prove" aria-hidden="true"><i>₹10</i><i>₹50</i><i>₹0</i></div>
+          </article>
+        </div>
+        <ul class="stats">
+          <li><b data-count="4000">0</b><span>random rule sets cross-checked against brute force on every test run</span></li>
+          <li><b data-count="0">0</b><span>floating-point numbers anywhere in a verdict</span></li>
+          <li><b data-count="0">0</b><span>runtime dependencies. One small engine, runs in Node and the browser</span></li>
+          <li><b data-count="3" data-suffix=" ms">0</b><span>to find the coffee-shop leak</span></li>
+        </ul>
+      </section>
+
+      <section id="history" class="history">
+        <div class="section-head">
+          <p class="kicker">This keeps happening</p>
+          <h2 class="section-title" data-split>The US Mint paid people to fly.</h2>
+        </div>
+        <div class="history-grid">
+          <div class="mint" data-reveal>
+            <svg class="mint-loop" viewBox="0 0 400 260" aria-hidden="true">
+              <path id="mint-path" class="mint-path" d="M200 30 C 330 30 370 90 370 130 C 370 170 330 230 200 230 C 70 230 30 170 30 130 C 30 90 70 30 200 30 Z" />
+              <g class="mint-node" transform="translate(200 30)"><circle r="30" /><text>card</text></g>
+              <g class="mint-node" transform="translate(370 130)"><circle r="30" /><text>coins</text></g>
+              <g class="mint-node" transform="translate(200 230)"><circle r="30" /><text>bank</text></g>
+              <g class="mint-node" transform="translate(30 130)"><circle r="30" /><text>pay</text></g>
+              <circle class="mint-coin" r="11" />
+            </svg>
+            <div class="mint-miles"><span>Miles earned</span><b data-miles>0</b></div>
+          </div>
+          <div class="mint-copy" data-reveal>
+            <p>Until July 2011 the US Mint sold $1 coins at face value, by credit card, with free shipping. People ordered them, deposited them at the bank, paid off the card and kept the air miles. Then did it again.</p>
+            <p>The Mint ended card payments for the program on 22 July 2011. Each rule was reasonable on its own. Together they made a loop.</p>
+            <p class="src">Source: <a href="https://www.npr.org/sections/money/2011/07/22/138610663/dollar-coin-loophole-closes-for-frequent-fliers">NPR Planet Money, 2011</a></p>
+            <button class="btn btn-ink magnetic" data-load="us-mint-coins">Run the Mint through Freelunch</button>
+          </div>
+        </div>
+        <div class="tickets">
+          <button class="ticket" data-load="refer-a-friend"><b>Free accounts</b><span>A bonus limited per account, when accounts cost nothing.</span><i>Open →</i></button>
+          <button class="ticket" data-load="gift-card-bonus"><b>Bonus credit</b><span>Gift cards with a top-up bonus that can buy more gift cards.</span><i>Open →</i></button>
+          <button class="ticket" data-load="blacksmith"><b>Game economies</b><span>A crafting recycler and a vendor that never met in testing.</span><i>Open →</i></button>
+          <button class="ticket" data-load="fair-cafe"><b>The fix</b><span>Take the points back on a refund. Proved safe, ₹50 ceiling.</span><i>Open →</i></button>
+        </div>
+      </section>
+
+      <section id="ship" class="ship">
+        <div class="section-head">
+          <p class="kicker">Ship it</p>
+          <h2 class="section-title" data-split>Catch it in review, not in the books.</h2>
+        </div>
+        <div class="ship-grid">
+          <div class="terminal" data-terminal>
+            <div class="editor-bar"><span class="dots"><i></i><i></i><i></i></span><span class="editor-file">terminal</span></div>
+            <pre class="term-body"><span class="term-cmd" data-type="npx github:saharshkumar7/freelunch check examples/corner-coffee.lunch"></span><span class="term-caret"></span>
+<span class="term-out" data-out>
+  <b>Corner Coffee</b> <i>examples/corner-coffee.lunch</i>
+  ----------------------------------------------------------
+  <em class="bad">FREE LUNCH. ₹10 every time round, forever.</em>
+  Money needed to start                                 ₹100
+
+  Repeat:  10 × (Buy a coffee, Refund a coffee), then Redeem points
+
+  One-line fixes, each proved to close every loop:
+  1. "Refund a coffee" also takes back the 10 points that "Buy a coffee" gave
+     <i>Refund a coffee: 1 coffee + 10 points -> ₹100</i>
+  2. "Buy a coffee" takes ₹101 instead of ₹100
+  3. "Refund a coffee" gives ₹99 instead of ₹100
+</span></pre>
+          </div>
+          <div class="ship-steps">
+            <article data-reveal>
+              <h3>In CI</h3>
+              <pre><code>- uses: saharshkumar7/freelunch@v0
+  with:
+    path: rules/</code></pre>
+              <p>Fails the pull request and points at the exact line to change.</p>
+            </article>
+            <article data-reveal>
+              <h3>In your tests</h3>
+              <pre><code>import { assertNoFreeLunch } from 'freelunch';
+
+assertNoFreeLunch(readFileSync('promo.lunch', 'utf8'));</code></pre>
+              <p>Throws with the exploit spelled out, so the failure explains itself.</p>
+            </article>
+            <article data-reveal>
+              <h3>Fix it for me</h3>
+              <pre><code>npx github:saharshkumar7/freelunch fix rules.lunch</code></pre>
+              <p>Changes as few lines as possible, then proves the file safe before saving.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-big" aria-hidden="true"><span data-footer>NO FREE LUNCH ✺ NO FREE LUNCH ✺ NO FREE LUNCH ✺&nbsp;</span></div>
+      <div class="footer-row">
+        <p>Built by <a href="https://github.com/saharshkumar7">Saharsh Kumar</a>. MIT licensed.</p>
+        <p>Proves what you write down. It can't see race conditions, rounding in your real code, or rules you left out.</p>
+        <a class="btn btn-paper magnetic" href="https://github.com/saharshkumar7/freelunch">Star it on GitHub</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

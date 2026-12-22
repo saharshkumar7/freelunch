@@ -1,0 +1,8 @@
+# "Buy a $100 gift card, get $10 extra", in a shop that sells gift cards for gift-card credit.
+shop Gift Card Bonus
+money cash $
+
+Buy a gift card: $100 -> 110 credit
+Buy a gift card with credit: 100 credit -> 110 credit
+Buy a hoodie: 55 credit -> 1 hoodie
+Return a hoodie: 1 hoodie -> $50

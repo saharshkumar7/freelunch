@@ -1,0 +1,7 @@
+# Three normal rules. Together they print money.
+shop Corner Coffee
+money cash ₹
+
+Buy a coffee: ₹100 -> 1 coffee + 10 points
+Refund a coffee: 1 coffee -> ₹100
+Redeem points: 100 points -> ₹10
