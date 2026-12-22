@@ -6,6 +6,8 @@
 
 <p align="center"><b>Prove nobody can loop your coupons, refunds, referrals and points for free money.</b></p>
 
+<p align="center"><a href="https://saharshkumar7.github.io/freelunch/"><b>Live site and playground →</b></a></p>
+
 <p align="center">
   <a href="https://github.com/saharshkumar7/freelunch/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/saharshkumar7/freelunch/actions/workflows/ci.yml/badge.svg" /></a>
   <img alt="Runtime dependencies: 0" src="https://img.shields.io/badge/runtime%20dependencies-0-1d5e3f" />
