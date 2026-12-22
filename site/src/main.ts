@@ -74,18 +74,20 @@ document.fonts.ready.then(() => {
     return;
   }
   // Intro: letters climb out of their lines, the sticker slaps on.
-  const title = SplitText.create('.hero-title .line', { type: 'chars', mask: 'lines' });
+  // Split into words as well as letters, so a line can only wrap between words.
+  const title = SplitText.create('.hero-title .line', { type: 'words, chars' });
   gsap
     .timeline({ defaults: { ease: 'expo.out' } })
-    .from(title.chars, { yPercent: 115, rotate: 8, duration: 1.1, stagger: 0.018 })
+    .from(title.chars, { yPercent: 115, autoAlpha: 0, rotate: 8, duration: 1.1, stagger: 0.018 })
     .from('.sticker', { scale: 0, rotate: -35, duration: 0.9, ease: 'elastic.out(1, 0.5)' }, 0.55)
     .from('[data-intro]', { y: 30, autoAlpha: 0, duration: 0.9, stagger: 0.09 }, 0.5)
     .from('.nav', { yPercent: -120, duration: 0.8 }, 0.3);
 
   // Section titles, word by word.
   $$('[data-split]').forEach((el) => {
-    const split = SplitText.create(el, { type: 'words', mask: 'words' });
-    gsap.from(split.words, { yPercent: 110, duration: 1, stagger: 0.06, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 85%' } });
+    // No mask: a clipping mask cuts off descenders, so the y in fly reads as a v.
+    const split = SplitText.create(el, { type: 'words' });
+    gsap.from(split.words, { yPercent: 110, autoAlpha: 0, duration: 1, stagger: 0.06, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 85%' } });
   });
   $$('[data-reveal]').forEach((el) =>
     gsap.from(el, { y: 60, autoAlpha: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 88%' } }),
